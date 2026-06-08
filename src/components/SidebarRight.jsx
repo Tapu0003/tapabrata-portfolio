@@ -1,6 +1,6 @@
 function SidebarRight() {
   return (
-    <div className="card side-card">
+    <div className="card side-card sidebar-right">
 
       <h2>About Me</h2>
 

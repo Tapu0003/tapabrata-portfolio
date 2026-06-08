@@ -1,6 +1,6 @@
 function SidebarLeft() {
   return (
-    <div className="card side-card">
+    <div className="card side-card sidebar-left">
 
       <h2>Tapabrata Das</h2>
 

@@ -1056,3 +1056,105 @@ animation: popupScale 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
   line-height: 50px;
   margin-top: 80px;
 }
+
+@media screen and (max-width: 768px) {
+
+  .main-card {
+    position: relative;
+    height: 650px;
+    overflow: hidden;
+  }
+
+  .hero-image {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+  }
+
+  .glass-panel {
+    position: absolute;
+
+    top: 10px;
+    left: 150px;
+
+    transform: translateX(-50%);
+
+    width: auto;
+    min-height: 220px;
+    height: 200px;
+
+    padding: 16px;
+
+    z-index: 10;
+
+    background: rgba(20, 20, 20, 0.45);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 20px;
+  }
+
+  .glass-panel h1 {
+    font-size: 2rem;
+    line-height: 1.0;
+    margin: 0 0 12px 0;
+  }
+
+  .glass-panel h3 {
+    font-size: 1rem;
+    margin: 10px 0;
+  }
+
+  .intern-badge {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 1px 14px;
+    font-size: 0.8rem;
+    margin-top: 1px;
+  }
+
+  .button-group {
+    margin-top: 1px;
+    gap: 12px;
+    margin-left: 7px;
+  }
+
+  .button-group button {
+    padding: 1px 14px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .hero-image {
+    background: #000 !important;
+  }
+
+}
+@media (max-width: 768px) {
+
+  .app-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .main-card {
+    order: 1;
+  }
+
+  .sidebar-left {
+    order: 2;
+  }
+
+  .sidebar-right {
+    order: 3;
+  }
+}
